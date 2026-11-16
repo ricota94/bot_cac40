@@ -7,9 +7,13 @@
   "https://fr.wikipedia.org/wiki/Modèle:Palette_CAC_Small"
  ],
  "non_trouvees": [
-  "Aramis Group",
+  "Abéo",
+  "Compagnie Chargeurs Invest",
+  "Dékuple",
   "European Gas Limited",
-  "Orège"
+  "Orège",
+  "Plesio",
+  "Électricité de Strasbourg"
  ],
  "valeurs": [
   {
@@ -309,14 +313,6 @@
    "source": "Euronext"
   },
   {
-   "name": "ABEO",
-   "mnemo": "ABEO",
-   "ticker": "ABEO.PA",
-   "secteur": "Consumer Cyclical",
-   "poids": null,
-   "source": "Wikipédia"
-  },
-  {
    "name": "AB Science",
    "mnemo": "AB",
    "ticker": "AB.PA",
@@ -344,6 +340,14 @@
    "name": "Akwel",
    "mnemo": "AKW",
    "ticker": "AKW.PA",
+   "secteur": "Consumer Cyclical",
+   "poids": null,
+   "source": "Wikipédia"
+  },
+  {
+   "name": "Aramis Group",
+   "mnemo": "ARAMI",
+   "ticker": "ARAMI.PA",
    "secteur": "Consumer Cyclical",
    "poids": null,
    "source": "Wikipédia"
@@ -397,14 +401,6 @@
    "source": "Wikipédia"
   },
   {
-   "name": "EPC Groupe",
-   "mnemo": "EXPL",
-   "ticker": "EXPL.PA",
-   "secteur": "Basic Materials",
-   "poids": null,
-   "source": "Wikipédia"
-  },
-  {
    "name": "Ekinops",
    "mnemo": "EKI",
    "ticker": "EKI.PA",
@@ -441,22 +437,6 @@
    "mnemo": "SIGHT",
    "ticker": "SIGHT.PA",
    "secteur": "Healthcare",
-   "poids": null,
-   "source": "Wikipédia"
-  },
-  {
-   "name": "Genfit",
-   "mnemo": "GNFT",
-   "ticker": "GNFT.PA",
-   "secteur": "Healthcare",
-   "poids": null,
-   "source": "Wikipédia"
-  },
-  {
-   "name": "Groupe Casino",
-   "mnemo": "CO",
-   "ticker": "CO.PA",
-   "secteur": "Consumer Defensive",
    "poids": null,
    "source": "Wikipédia"
   },
@@ -501,14 +481,6 @@
    "source": "Wikipédia"
   },
   {
-   "name": "Inventiva",
-   "mnemo": "IVA",
-   "ticker": "IVA.PA",
-   "secteur": "Healthcare",
-   "poids": null,
-   "source": "Wikipédia"
-  },
-  {
    "name": "Jacquet Metals Service",
    "mnemo": "JCQ",
    "ticker": "JCQ.PA",
@@ -520,22 +492,6 @@
    "name": "Lacroix",
    "mnemo": "LACR",
    "ticker": "LACR.PA",
-   "secteur": "Technology",
-   "poids": null,
-   "source": "Wikipédia"
-  },
-  {
-   "name": "Lhyfe",
-   "mnemo": "ALHYF",
-   "ticker": "ALHYF.PA",
-   "secteur": "",
-   "poids": null,
-   "source": "Wikipédia"
-  },
-  {
-   "name": "Linedata",
-   "mnemo": "LIN",
-   "ticker": "LIN.PA",
    "secteur": "Technology",
    "poids": null,
    "source": "Wikipédia"
@@ -553,22 +509,6 @@
    "mnemo": "MDM",
    "ticker": "MDM.PA",
    "secteur": "Consumer Cyclical",
-   "poids": null,
-   "source": "Wikipédia"
-  },
-  {
-   "name": "Maurel & Prom",
-   "mnemo": "MAU",
-   "ticker": "MAU.PA",
-   "secteur": "Energy",
-   "poids": null,
-   "source": "Wikipédia"
-  },
-  {
-   "name": "Mersen",
-   "mnemo": "MRN",
-   "ticker": "MRN.PA",
-   "secteur": "Industrials",
    "poids": null,
    "source": "Wikipédia"
   },
@@ -593,14 +533,6 @@
    "mnemo": "PARRO",
    "ticker": "PARRO.PA",
    "secteur": "Technology",
-   "poids": null,
-   "source": "Wikipédia"
-  },
-  {
-   "name": "Plastivaloire",
-   "mnemo": "PVL",
-   "ticker": "PVL.PA",
-   "secteur": "",
    "poids": null,
    "source": "Wikipédia"
   },
