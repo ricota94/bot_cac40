@@ -13,6 +13,7 @@
   "European Gas Limited",
   "Orège",
   "Plesio",
+  "Transgene",
   "Électricité de Strasbourg"
  ],
  "valeurs": [
@@ -573,14 +574,6 @@
    "mnemo": "TFF",
    "ticker": "TFF.PA",
    "secteur": "",
-   "poids": null,
-   "source": "Wikipédia"
-  },
-  {
-   "name": "Transgene",
-   "mnemo": "TNG",
-   "ticker": "TNG.PA",
-   "secteur": "Healthcare",
    "poids": null,
    "source": "Wikipédia"
   },
